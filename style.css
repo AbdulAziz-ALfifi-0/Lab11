@@ -1,0 +1,121 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eef3f8;
+    margin: 0;
+    padding: 30px;
+}
+
+h1 {
+    text-align: center;
+    color: #1f3c5b;
+    margin-bottom: 25px;
+}
+
+form {
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    max-width: 700px;
+    margin: 0 auto;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+}
+
+fieldset {
+    border: 1px solid #c8d6e5;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    padding: 20px;
+}
+
+legend {
+    font-weight: bold;
+    color: #1f3c5b;
+    padding: 0 10px;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: #333;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="email"],
+input[type="date"],
+input[type="number"],
+input[list],
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #b8c7d9;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    box-sizing: border-box;
+    font-size: 15px;
+}
+
+input[type="file"],
+input[type="color"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #b8c7d9;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    box-sizing: border-box;
+    background-color: #f9fbfd;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus,
+input[type="email"]:focus,
+input[type="date"]:focus,
+input[type="number"]:focus,
+input[list]:focus,
+select:focus,
+textarea:focus {
+    border-color: #0077cc;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 119, 204, 0.4);
+}
+
+.option-group label {
+    font-weight: normal;
+    margin: 8px 0;
+}
+
+.option-group input {
+    margin-right: 8px;
+}
+
+.button-container {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+input[type="submit"],
+input[type="reset"] {
+    background-color: #1f76bd;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+input[type="reset"] {
+    background-color: #6c757d;
+}
+
+input[type="submit"]:hover {
+    background-color: #155d96;
+}
+
+input[type="reset"]:hover {
+    background-color: #555f66;
+}

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Club Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Student Club Registration</h1>
+
+    <form action="#" method="post">
+
+        <fieldset>
+            <legend>Personal Information</legend>
+
+            <label for="first-name">First Name</label>
+            <input type="text" id="first-name" name="first-name" placeholder="Enter your first name" required>
+
+            <label for="last-name">Last Name</label>
+            <input type="text" id="last-name" name="last-name" placeholder="Enter your last name" required>
+
+            <label for="student-id">Student ID</label>
+            <input type="text" id="student-id" name="student-id" placeholder="Enter your student ID" required>
+
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" placeholder="Enter your password">
+
+            <label for="email">University Email</label>
+            <input type="email" id="email" name="email" placeholder="Enter your university email" required>
+        </fieldset>
+
+        <fieldset>
+            <legend>Academic Year</legend>
+
+            <div class="option-group">
+                <label><input type="radio" name="academic-year" value="first-year"> First Year</label>
+                <label><input type="radio" name="academic-year" value="second-year"> Second Year</label>
+                <label><input type="radio" name="academic-year" value="third-year"> Third Year</label>
+                <label><input type="radio" name="academic-year" value="fourth-year"> Fourth Year</label>
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>Areas of Interest</legend>
+
+            <div class="option-group">
+                <label><input type="checkbox" name="interest" value="web-development"> Web Development</label>
+                <label><input type="checkbox" name="interest" value="ui-design"> UI Design</label>
+                <label><input type="checkbox" name="interest" value="artificial-intelligence"> Artificial Intelligence</label>
+                <label><input type="checkbox" name="interest" value="cybersecurity"> Cybersecurity</label>
+            </div>
+        </fieldset>
+
+        <label for="college">College</label>
+        <select id="college" name="college">
+            <option value="">Select your college</option>
+            <option value="computing">College of Computing</option>
+            <option value="engineering">College of Engineering</option>
+            <option value="business">College of Business</option>
+            <option value="medicine">College of Medicine</option>
+        </select>
+
+        <label for="reason">Why do you want to join the club?</label>
+        <textarea id="reason" name="reason" rows="4" placeholder="Write your answer here"></textarea>
+
+        <label for="meeting-date">Preferred Meeting Date</label>
+        <input type="date" id="meeting-date" name="meeting-date">
+
+        <label for="hours">Weekly Available Hours</label>
+        <input type="number" id="hours" name="hours" min="1" max="20" placeholder="Enter a number from 1 to 20">
+
+        <label for="student-card">Upload Student ID Card</label>
+        <input type="file" id="student-card" name="student-card">
+
+        <label for="favorite-color">Choose Your Favorite Color</label>
+        <input type="color" id="favorite-color" name="favorite-color">
+
+        <label for="browser">Favorite Browser</label>
+        <input list="browsers" id="browser" name="browser" placeholder="Choose or type a browser">
+        <datalist id="browsers">
+            <option value="Chrome">
+            <option value="Edge">
+            <option value="Firefox">
+            <option value="Safari">
+            <option value="Opera">
+        </datalist>
+
+        <div class="button-container">
+            <input type="submit" value="Submit">
+            <input type="reset" value="Reset">
+        </div>
+
+    </form>
+
+</body>
+</html>
